@@ -1,0 +1,87 @@
+{
+  "date": "2026-04-23",
+  "predictions": {
+    "spy": {
+      "direction": "bullish",
+      "probability_up": 0.581,
+      "predicted_return": 0.317,
+      "confidence": "low",
+      "confidence_pct": 58.1,
+      "key_drivers": [
+        {
+          "feature": "spy_vol_trend_5d",
+          "importance": 0.0841,
+          "value": -0.269,
+          "direction": "bearish"
+        },
+        {
+          "feature": "yield_spread_proxy",
+          "importance": 0.076,
+          "value": 0.379,
+          "direction": "bullish"
+        },
+        {
+          "feature": "spy_price_vs_50ma_pct",
+          "importance": 0.0758,
+          "value": 5.173,
+          "direction": "bullish"
+        },
+        {
+          "feature": "spy_return_1m",
+          "importance": 0.0702,
+          "value": 8.519,
+          "direction": "bullish"
+        },
+        {
+          "feature": "xlu_relative_1m",
+          "importance": 0.0673,
+          "value": -8.318,
+          "direction": "bullish"
+        }
+      ],
+      "model_trained_at": "2026-04-23T11:52:22.178145",
+      "model_accuracy": 0.5169
+    },
+    "qqq": {
+      "direction": "bearish",
+      "probability_up": 0.45,
+      "predicted_return": 0.549,
+      "confidence": "low",
+      "confidence_pct": 55.0,
+      "key_drivers": [
+        {
+          "feature": "yield_spread_proxy",
+          "importance": 0.0909,
+          "value": 0.379,
+          "direction": "bullish"
+        },
+        {
+          "feature": "spy_vol_trend_5d",
+          "importance": 0.077,
+          "value": -0.269,
+          "direction": "bearish"
+        },
+        {
+          "feature": "vix_value",
+          "importance": 0.071,
+          "value": 18.92,
+          "direction": "bearish"
+        },
+        {
+          "feature": "xlk_relative_1m",
+          "importance": 0.0685,
+          "value": 6.918,
+          "direction": "bullish"
+        },
+        {
+          "feature": "spy_return_1m",
+          "importance": 0.0659,
+          "value": 8.519,
+          "direction": "bullish"
+        }
+      ],
+      "model_trained_at": "2026-04-23T11:52:24.199750",
+      "model_accuracy": 0.4892
+    }
+  }
+}

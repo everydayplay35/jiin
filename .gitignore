@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+.env.*.local
+
+# Data and logs (large, regenerated)
+data/raw/
+data/cache/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pipeline intermediate artifacts (keep output/data.db — see below)
+output/*.csv
+output/*.joblib
+output/picks/
+output/reports/
+output/*.db-shm
+output/*.db-wal
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Board SQLite (ephemeral, generated at runtime)
+frontend/board.db
+frontend/board.db-shm
+frontend/board.db-wal
+
+# Frontend data WAL (only commit data.db itself)
+frontend/data/*.db-shm
+frontend/data/*.db-wal
+
+# Misc
+.claude/
+result/

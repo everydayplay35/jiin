@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "functions": {
+    "app/api/live/quote/route.ts": {
+      "maxDuration": 10
+    },
+    "app/api/live/quotes/route.ts": {
+      "maxDuration": 15
+    }
+  }
+}

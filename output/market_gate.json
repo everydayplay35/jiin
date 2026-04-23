@@ -1,0 +1,138 @@
+{
+  "gate": "CAUTION",
+  "score": 56.6,
+  "reasons": [
+    "섹터 평균 점수 56.6점 — 혼조세",
+    "강세 6개 / 약세 2개 섹터",
+    "SPY 다이버전스 경고: bearish_div"
+  ],
+  "metrics": {
+    "avg_score": 56.6,
+    "bullish_sectors": 6,
+    "bearish_sectors": 2,
+    "top_sector": "Technology",
+    "bottom_sector": "Energy",
+    "divergence": "bearish_div",
+    "divergence_warning": true
+  },
+  "sectors": [
+    {
+      "name": "Technology",
+      "ticker": "XLK",
+      "score": 73.8,
+      "signal": "BULLISH",
+      "price": 154.35,
+      "change_1d": 1.53,
+      "rsi": 75.07,
+      "rs_vs_spy": 0.0474
+    },
+    {
+      "name": "Health Care",
+      "ticker": "XLV",
+      "score": 49.7,
+      "signal": "NEUTRAL",
+      "price": 148.8,
+      "change_1d": 1.49,
+      "rsi": 51.07,
+      "rs_vs_spy": -0.0668
+    },
+    {
+      "name": "Financials",
+      "ticker": "XLF",
+      "score": 64.6,
+      "signal": "BULLISH",
+      "price": 52.43,
+      "change_1d": 0.77,
+      "rsi": 66.42,
+      "rs_vs_spy": -0.0212
+    },
+    {
+      "name": "Cons Disc",
+      "ticker": "XLY",
+      "score": 70.6,
+      "signal": "BULLISH",
+      "price": 120.41,
+      "change_1d": 2.36,
+      "rsi": 68.41,
+      "rs_vs_spy": 0.0249
+    },
+    {
+      "name": "Cons Staples",
+      "ticker": "XLP",
+      "score": 48.9,
+      "signal": "NEUTRAL",
+      "price": 82.46,
+      "change_1d": 1.26,
+      "rsi": 49.43,
+      "rs_vs_spy": -0.0748
+    },
+    {
+      "name": "Energy",
+      "ticker": "XLE",
+      "score": 30.0,
+      "signal": "BEARISH",
+      "price": 55.02,
+      "change_1d": -2.76,
+      "rsi": 37.38,
+      "rs_vs_spy": -0.1612
+    },
+    {
+      "name": "Industrials",
+      "ticker": "XLI",
+      "score": 59.8,
+      "signal": "NEUTRAL",
+      "price": 173.51,
+      "change_1d": 1.87,
+      "rsi": 60.9,
+      "rs_vs_spy": -0.0187
+    },
+    {
+      "name": "Materials",
+      "ticker": "XLB",
+      "score": 64.2,
+      "signal": "BULLISH",
+      "price": 51.88,
+      "change_1d": 0.25,
+      "rsi": 60.88,
+      "rs_vs_spy": 0.0143
+    },
+    {
+      "name": "Real Estate",
+      "ticker": "XLRE",
+      "score": 67.3,
+      "signal": "BULLISH",
+      "price": 44.48,
+      "change_1d": 1.53,
+      "rsi": 75.9,
+      "rs_vs_spy": 0.0083
+    },
+    {
+      "name": "Utilities",
+      "ticker": "XLU",
+      "score": 33.1,
+      "signal": "BEARISH",
+      "price": 46.16,
+      "change_1d": -0.41,
+      "rsi": 50.56,
+      "rs_vs_spy": -0.0539
+    },
+    {
+      "name": "Communication",
+      "ticker": "XLC",
+      "score": 60.7,
+      "signal": "BULLISH",
+      "price": 119.1,
+      "change_1d": 0.23,
+      "rsi": 69.64,
+      "rs_vs_spy": -0.0303
+    }
+  ],
+  "spy_divergence": {
+    "signal": "bearish_div",
+    "label": "약세 다이버전스 — 가격↑ + 거래량↓. 상승 동력 약화.",
+    "severity": "warning",
+    "spy_price": 710.14,
+    "change_10d_pct": 8.28,
+    "vol_ratio_2d_vs_20d_avg": 0.71
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "generated_at": "2026-04-23 21:50:47",
+  "regime": "neutral",
+  "verdict": "CAUTION",
+  "market_context": {
+    "regime": "neutral",
+    "verdict": "CAUTION",
+    "index_prediction": {
+      "spy_direction": "bullish",
+      "spy_probability": 0.581,
+      "qqq_direction": "bearish",
+      "qqq_probability": 0.45
+    },
+    "ai_sell_count": 0,
+    "prediction_warning_active": false
+  },
+  "portfolio_summary": {
+    "total_value": 100000,
+    "invested_pct": 50.0,
+    "cash_pct": 50.0,
+    "total_var_dollar": 4691.0,
+    "risk_budget_status": "WARNING"
+  },
+  "alerts": [
+    {
+      "level": "WARNING",
+      "category": "risk_budget",
+      "ticker": "PORTFOLIO",
+      "message": "리스크 예산 주의: Technology 섹터 40% >= 한도 35%",
+      "value": 4.69,
+      "threshold": 5.0,
+      "action": "MONITOR",
+      "timestamp": "2026-04-23T21:50:47.881372"
+    },
+    {
+      "level": "WARNING",
+      "category": "concentration",
+      "ticker": "PORTFOLIO",
+      "message": "섹터 집중도 초과: Technology 40% >= 한도 35%",
+      "value": 0,
+      "threshold": 35.0,
+      "action": "MONITOR",
+      "timestamp": "2026-04-23T21:50:47.881372"
+    },
+    {
+      "level": "INFO",
+      "category": "regime",
+      "ticker": "PORTFOLIO",
+      "message": "Regime: neutral | Verdict: CAUTION",
+      "value": 0,
+      "threshold": 0,
+      "action": "MONITOR",
+      "timestamp": "2026-04-23T21:50:47.881372"
+    },
+    {
+      "level": "INFO",
+      "category": "risk_budget",
+      "ticker": "PORTFOLIO",
+      "message": "VaR(5일): $4,691 (WARNING)",
+      "value": -4.69,
+      "threshold": 5.0,
+      "action": "MONITOR",
+      "timestamp": "2026-04-23T21:50:47.881372"
+    }
+  ],
+  "position_sizes": [
+    {
+      "ticker": "DAL",
+      "company_name": "Delta Air Lines, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "WDC",
+      "company_name": "Western Digital Corporation",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "HPE",
+      "company_name": "Hewlett Packard Enterprise Company",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "CCL",
+      "company_name": "Carnival Corporation & plc",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "SNDK",
+      "company_name": "Sandisk Corporation",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "UAL",
+      "company_name": "United Airlines Holdings, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "LYV",
+      "company_name": "Live Nation Entertainment, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "LITE",
+      "company_name": "Lumentum Holdings Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "Q",
+      "company_name": "Qnity Electronics, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "ALL",
+      "company_name": "The Allstate Corporation",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "CVNA",
+      "company_name": "Carvana Co.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "TER",
+      "company_name": "Teradyne, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "GLW",
+      "company_name": "Corning Incorporated",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "MRK",
+      "company_name": "Merck & Co., Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "BKR",
+      "company_name": "Baker Hughes Company",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "CRH",
+      "company_name": "CRH plc",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "EBAY",
+      "company_name": "eBay Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "WST",
+      "company_name": "West Pharmaceutical Services, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "FITB",
+      "company_name": "Fifth Third Bancorp",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "AMD",
+      "company_name": "Advanced Micro Devices, Inc.",
+      "grade": "B",
+      "base_pct": 5.0,
+      "grade_multiplier": 1.0,
+      "regime_multiplier": 0.8,
+      "verdict_cap": "50% cap",
+      "final_pct": 2.5,
+      "dollar_amount": 2500.0
+    },
+    {
+      "ticker": "CASH",
+      "company_name": "",
+      "grade": "",
+      "base_pct": 0,
+      "grade_multiplier": 0,
+      "regime_multiplier": 0,
+      "verdict_cap": "",
+      "final_pct": 50.0,
+      "dollar_amount": 50000.0
+    }
+  ],
+  "stop_loss_status": [],
+  "drawdowns": {
+    "DAL": {
+      "current_price": 68.41,
+      "peak_price": 75.15,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -8.96,
+      "max_dd": -22.9,
+      "from_peak_days": 75
+    },
+    "WDC": {
+      "current_price": 389.1,
+      "peak_price": 389.1,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": 0.0,
+      "max_dd": -20.59,
+      "from_peak_days": 0
+    },
+    "HPE": {
+      "current_price": 28.51,
+      "peak_price": 28.76,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -0.87,
+      "max_dd": -16.56,
+      "from_peak_days": 1
+    },
+    "CCL": {
+      "current_price": 26.94,
+      "peak_price": 33.83,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -20.38,
+      "max_dd": -29.3,
+      "from_peak_days": 75
+    },
+    "SNDK": {
+      "current_price": 979.07,
+      "peak_price": 979.07,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": 0.0,
+      "max_dd": -25.85,
+      "from_peak_days": 0
+    },
+    "UAL": {
+      "current_price": 91.71,
+      "peak_price": 116.93,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -21.57,
+      "max_dd": -27.13,
+      "from_peak_days": 63
+    },
+    "LYV": {
+      "current_price": 154.63,
+      "peak_price": 166.28,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -7.01,
+      "max_dd": -12.13,
+      "from_peak_days": 8
+    },
+    "LITE": {
+      "current_price": 873.6,
+      "peak_price": 897.3,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -2.64,
+      "max_dd": -28.7,
+      "from_peak_days": 12
+    },
+    "Q": {
+      "current_price": 139.25,
+      "peak_price": 139.25,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": 0.0,
+      "max_dd": -15.56,
+      "from_peak_days": 0
+    },
+    "ALL": {
+      "current_price": 214.16,
+      "peak_price": 218.23,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -1.87,
+      "max_dd": -7.09,
+      "from_peak_days": 7
+    },
+    "CVNA": {
+      "current_price": 416.79,
+      "peak_price": 477.72,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -12.75,
+      "max_dd": -41.12,
+      "from_peak_days": 85
+    },
+    "TER": {
+      "current_price": 385.18,
+      "peak_price": 385.18,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": 0.0,
+      "max_dd": -20.35,
+      "from_peak_days": 0
+    },
+    "GLW": {
+      "current_price": 168.76,
+      "peak_price": 175.17,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -3.66,
+      "max_dd": -23.01,
+      "from_peak_days": 9
+    },
+    "MRK": {
+      "current_price": 112.89,
+      "peak_price": 123.18,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -8.35,
+      "max_dd": -8.62,
+      "from_peak_days": 14
+    },
+    "BKR": {
+      "current_price": 62.54,
+      "peak_price": 65.26,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -4.17,
+      "max_dd": -16.86,
+      "from_peak_days": 54
+    },
+    "CRH": {
+      "current_price": 116.09,
+      "peak_price": 128.7,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -9.8,
+      "max_dd": -22.51,
+      "from_peak_days": 71
+    },
+    "EBAY": {
+      "current_price": 105.63,
+      "peak_price": 107.13,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -1.4,
+      "max_dd": -16.59,
+      "from_peak_days": 2
+    },
+    "WST": {
+      "current_price": 274.41,
+      "peak_price": 278.0,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -1.29,
+      "max_dd": -9.14,
+      "from_peak_days": 2
+    },
+    "FITB": {
+      "current_price": 50.56,
+      "peak_price": 54.59,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": -7.38,
+      "max_dd": -21.21,
+      "from_peak_days": 75
+    },
+    "AMD": {
+      "current_price": 303.46,
+      "peak_price": 303.46,
+      "entry_price": 0.0,
+      "from_entry_pct": null,
+      "from_peak_pct": 0.0,
+      "max_dd": -26.47,
+      "from_peak_days": 0
+    }
+  },
+  "concentration": {
+    "sector_concentration": {
+      "Industrials": {
+        "count": 2,
+        "pct": 10.0
+      },
+      "Technology": {
+        "count": 8,
+        "pct": 40.0
+      },
+      "Consumer Cyclical": {
+        "count": 3,
+        "pct": 15.0
+      },
+      "Communication Services": {
+        "count": 1,
+        "pct": 5.0
+      },
+      "Financial Services": {
+        "count": 2,
+        "pct": 10.0
+      },
+      "Healthcare": {
+        "count": 2,
+        "pct": 10.0
+      },
+      "Energy": {
+        "count": 1,
+        "pct": 5.0
+      },
+      "Basic Materials": {
+        "count": 1,
+        "pct": 5.0
+      }
+    },
+    "concentration_warnings": [
+      "Technology 40% >= 한도 35%"
+    ],
+    "high_correlation_pairs": [
+      {
+        "pair": [
+          "DAL",
+          "UAL"
+        ],
+        "corr": 0.865
+      }
+    ],
+    "correlation_exposure": {},
+    "correlation_threshold": 0.8
+  },
+  "component_var": [
+    {
+      "ticker": "SNDK",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.462,
+      "component_var_dollar": 461.92,
+      "contribution_pct": 12.9,
+      "marginal_var": 18.477
+    },
+    {
+      "ticker": "LITE",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.398,
+      "component_var_dollar": 398.02,
+      "contribution_pct": 11.1,
+      "marginal_var": 15.921
+    },
+    {
+      "ticker": "WDC",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.347,
+      "component_var_dollar": 347.27,
+      "contribution_pct": 9.7,
+      "marginal_var": 13.891
+    },
+    {
+      "ticker": "TER",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.302,
+      "component_var_dollar": 301.95,
+      "contribution_pct": 8.4,
+      "marginal_var": 12.078
+    },
+    {
+      "ticker": "GLW",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.245,
+      "component_var_dollar": 244.55,
+      "contribution_pct": 6.8,
+      "marginal_var": 9.782
+    },
+    {
+      "ticker": "Q",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.232,
+      "component_var_dollar": 232.07,
+      "contribution_pct": 6.5,
+      "marginal_var": 9.283
+    },
+    {
+      "ticker": "CVNA",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.21,
+      "component_var_dollar": 209.84,
+      "contribution_pct": 5.8,
+      "marginal_var": 8.394
+    },
+    {
+      "ticker": "AMD",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.206,
+      "component_var_dollar": 205.67,
+      "contribution_pct": 5.7,
+      "marginal_var": 8.227
+    },
+    {
+      "ticker": "CCL",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.2,
+      "component_var_dollar": 199.84,
+      "contribution_pct": 5.6,
+      "marginal_var": 7.994
+    },
+    {
+      "ticker": "UAL",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.202,
+      "component_var_dollar": 201.76,
+      "contribution_pct": 5.6,
+      "marginal_var": 8.07
+    },
+    {
+      "ticker": "DAL",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.159,
+      "component_var_dollar": 158.92,
+      "contribution_pct": 4.4,
+      "marginal_var": 6.357
+    },
+    {
+      "ticker": "HPE",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.123,
+      "component_var_dollar": 123.09,
+      "contribution_pct": 3.4,
+      "marginal_var": 4.924
+    },
+    {
+      "ticker": "CRH",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.113,
+      "component_var_dollar": 112.69,
+      "contribution_pct": 3.1,
+      "marginal_var": 4.508
+    },
+    {
+      "ticker": "EBAY",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.084,
+      "component_var_dollar": 84.06,
+      "contribution_pct": 2.3,
+      "marginal_var": 3.362
+    },
+    {
+      "ticker": "FITB",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.081,
+      "component_var_dollar": 80.88,
+      "contribution_pct": 2.3,
+      "marginal_var": 3.235
+    },
+    {
+      "ticker": "WST",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.08,
+      "component_var_dollar": 80.34,
+      "contribution_pct": 2.2,
+      "marginal_var": 3.214
+    },
+    {
+      "ticker": "BKR",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.077,
+      "component_var_dollar": 76.88,
+      "contribution_pct": 2.1,
+      "marginal_var": 3.075
+    },
+    {
+      "ticker": "LYV",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.054,
+      "component_var_dollar": 53.56,
+      "contribution_pct": 1.5,
+      "marginal_var": 2.142
+    },
+    {
+      "ticker": "MRK",
+      "weight_pct": 2.5,
+      "component_var_pct": 0.038,
+      "component_var_dollar": 38.38,
+      "contribution_pct": 1.1,
+      "marginal_var": 1.535
+    },
+    {
+      "ticker": "ALL",
+      "weight_pct": 2.5,
+      "component_var_pct": -0.019,
+      "component_var_dollar": -18.65,
+      "contribution_pct": -0.5,
+      "marginal_var": -0.746
+    }
+  ],
+  "stress_scenarios": [],
+  "cdar": [
+    {
+      "ticker": "DAL",
+      "cdar_pct": -20.999,
+      "cvar_pct": -4.854,
+      "max_dd_pct": -22.9,
+      "current_dd_pct": -8.96,
+      "period": "6mo",
+      "alpha": 0.05
+    },
+    {
+      "ticker": "WDC",
+      "cdar_pct": -17.438,
+      "cvar_pct": -8.563,
+      "max_dd_pct": -20.59,
+      "current_dd_pct": 0.0,
+      "period": "6mo",
+      "alpha": 0.05
+    },
+    {
+      "ticker": "HPE",
+      "cdar_pct": -18.272,
+      "cvar_pct": -5.837,
+      "max_dd_pct": -20.35,
+      "current_dd_pct": -0.87,
+      "period": "6mo",
+      "alpha": 0.05
+    },
+    {
+      "ticker": "CCL",
+      "cdar_pct": -28.617,
+      "cvar_pct": -6.799,
+      "max_dd_pct": -29.3,
+      "current_dd_pct": -20.38,
+      "period": "6mo",
+      "alpha": 0.05
+    },
+    {
+      "ticker": "SNDK",
+      "cdar_pct": -28.807,
+      "cvar_pct": -13.24,
+      "max_dd_pct": -31.34,
+      "current_dd_pct": 0.0,
+      "period": "6mo",
+      "alpha": 0.05
+    }
+  ]
+}
